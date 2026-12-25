@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://animal-encyclopedia.github.io/sitemap.xml

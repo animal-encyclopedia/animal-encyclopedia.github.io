@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Animal Encyclopedia 新手養寵圖鑑 4-Element Logo">
+  <defs>
+    <!-- Dreamy Twilight Sky Background -->
+    <radialGradient id="bgGrad" cx="50%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#2c5988"/>
+      <stop offset="54%" stop-color="#142b52"/>
+      <stop offset="100%" stop-color="#09152a"/>
+    </radialGradient>
+
+    <!-- Warm Center Glow -->
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#f5cfa0" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#c98f7e" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#102546" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Metallic Warm Gold -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff2cf"/>
+      <stop offset="48%" stop-color="#f0c97e"/>
+      <stop offset="100%" stop-color="#c88d42"/>
+    </linearGradient>
+
+    <!-- Soft Cream -->
+    <linearGradient id="creamGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffaf0"/>
+      <stop offset="100%" stop-color="#f2ddc0"/>
+    </linearGradient>
+
+    <!-- Panel Fill Gradients -->
+    <linearGradient id="tileTL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#234775"/>
+      <stop offset="100%" stop-color="#122747"/>
+    </linearGradient>
+    <linearGradient id="tileTR" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#264368"/>
+      <stop offset="100%" stop-color="#122542"/>
+    </linearGradient>
+    <linearGradient id="tileBL" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1f4970"/>
+      <stop offset="100%" stop-color="#102644"/>
+    </linearGradient>
+    <linearGradient id="tileBR" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#274066"/>
+      <stop offset="100%" stop-color="#122440"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Full-bleed twilight square background -->
+  <rect width="512" height="512" fill="url(#bgGrad)"/>
+  <rect width="512" height="512" fill="url(#centerGlow)"/>
+
+  <!-- Double Circular Gold Crest with generous clearance around tiles -->
+  <circle cx="256" cy="256" r="230" fill="none" stroke="url(#goldGrad)" stroke-width="5" stroke-opacity="0.92"/>
+  <circle cx="256" cy="256" r="215" fill="none" stroke="#f5cfa0" stroke-width="1.5" stroke-opacity="0.4" stroke-dasharray="5 7"/>
+
+  <!-- 4 Cardinal Compass Pointers (N / E / S / W) -->
+  <g fill="#fff2cf" opacity="0.9">
+    <polygon points="256,31 261,44 256,40 251,44"/>
+    <polygon points="481,256 468,261 472,256 468,251"/>
+    <polygon points="256,481 261,468 256,472 251,468"/>
+    <polygon points="31,256 44,261 40,256 44,251"/>
+  </g>
+
+  <!-- 2×2 Rounded Square Grid (comfortably inside the r=215 dashed circle!) -->
+  <g stroke="#f0c97e" stroke-width="4">
+    <rect x="108" y="108" width="140" height="140" rx="24" fill="url(#tileTL)"/>
+    <rect x="264" y="108" width="140" height="140" rx="24" fill="url(#tileTR)"/>
+    <rect x="108" y="264" width="140" height="140" rx="24" fill="url(#tileBL)"/>
+    <rect x="264" y="264" width="140" height="140" rx="24" fill="url(#tileBR)"/>
+  </g>
+
+  <!-- Center Compass Star Junction -->
+  <g filter="url(#softGlow)">
+    <circle cx="256" cy="256" r="19" fill="#102546" stroke="#f0c97e" stroke-width="3.5"/>
+    <path d="M256 241 Q258 253 271 256 Q258 259 256 271 Q254 259 241 256 Q254 253 256 241 Z" fill="#fff5d8"/>
+  </g>
+
+  <!-- 1. TOP-LEFT: CAT PAW (貓掌 — soft heart-like pad, smooth round toes) -->
+  <g transform="translate(178,180)">
+    <g fill="#fff8e8">
+      <ellipse cx="-33" cy="-10" rx="11" ry="14" transform="rotate(-22 -33 -10)"/>
+      <ellipse cx="-12" cy="-29" rx="10.5" ry="14.5" transform="rotate(-8 -12 -29)"/>
+      <ellipse cx="12" cy="-29" rx="10.5" ry="14.5" transform="rotate(8 12 -29)"/>
+      <ellipse cx="33" cy="-10" rx="11" ry="14" transform="rotate(22 33 -10)"/>
+    </g>
+    <path d="M0 0
+             C-10 -9 -30 -3 -30 16
+             C-30 32 -14 40 0 36
+             C14 40 30 32 30 16
+             C30 -3 10 -9 0 0 Z"
+          fill="#f0c97e"/>
+  </g>
+
+  <!-- 2. TOP-RIGHT: DOG PAW (狗掌 — sturdy triangular pad + subtle claws) -->
+  <g transform="translate(334,180)">
+    <g fill="#f0c97e">
+      <polygon points="-40,-27 -34,-18 -30,-22"/>
+      <polygon points="-16,-48 -15,-39 -9,-39"/>
+      <polygon points="16,-48 15,-39 9,-39"/>
+      <polygon points="40,-27 34,-18 30,-22"/>
+    </g>
+    <g fill="#fff8e8">
+      <ellipse cx="-31" cy="-8" rx="11" ry="14.5" transform="rotate(-25 -31 -8)"/>
+      <ellipse cx="-12" cy="-27" rx="10.5" ry="15" transform="rotate(-8 -12 -27)"/>
+      <ellipse cx="12" cy="-27" rx="10.5" ry="15" transform="rotate(8 12 -27)"/>
+      <ellipse cx="31" cy="-8" rx="11" ry="14.5" transform="rotate(25 31 -8)"/>
+    </g>
+    <path d="M0 -6
+             C12 -6 19 4 27 15
+             C33 24 29 38 17 36
+             C10 35 5 32 0 32
+             C-5 32 -10 35 -17 36
+             C-29 38 -33 24 -27 15
+             C-19 4 -12 -6 0 -6 Z"
+          fill="#f0c97e"/>
+  </g>
+
+  <!-- 3. BOTTOM-LEFT: FISH PECTORAL FIN (魚的側胸鰭 / 魚的手 — NOT tail, NOT dorsal!) -->
+  <g transform="translate(178,334)">
+    <!-- Subtle fish body & head silhouette in muted twilight cream so pectoral fin reads unmistakably -->
+    <path d="M-46 -4
+             C-32 -28 -2 -34 28 -20
+             C38 -15 44 -8 48 -4
+             C44 4 36 16 22 24
+             C-6 36 -34 26 -46 -4 Z"
+          fill="#2d5b8c" stroke="#fdf4e6" stroke-width="2.6" stroke-linejoin="round" opacity="0.72"/>
+    <!-- Cute eye & curved gill line -->
+    <circle cx="-26" cy="-6" r="4" fill="#fff8e8"/>
+    <path d="M-12 -18 C-4 -6 -4 10 -12 20" fill="none" stroke="#fdf4e6" stroke-width="2.4" stroke-linecap="round" opacity="0.65"/>
+    <!-- Water bubbles -->
+    <circle cx="-44" cy="-26" r="4.2" fill="none" stroke="#fdf4e6" stroke-width="2" opacity="0.75"/>
+    <circle cx="-34" cy="-37" r="2.8" fill="#fdf4e6" opacity="0.65"/>
+    <!-- HIGHLIGHTED GOLDEN PECTORAL FIN (撥水嘅側手鰭!) -->
+    <path d="M-4 4
+             C8 -6 30 -10 39 4
+             C45 14 40 28 28 34
+             C16 40 2 38 -6 26
+             C-10 18 -10 10 -4 4 Z"
+          fill="url(#goldGrad)" stroke="#fff5d8" stroke-width="2.4" stroke-linejoin="round"/>
+    <!-- Delicate golden-navy fin rays -->
+    <g fill="none" stroke="#142b52" stroke-width="2" stroke-linecap="round" opacity="0.75">
+      <path d="M-1 9 C14 3 26 4 35 10"/>
+      <path d="M-1 14 C14 12 26 15 34 21"/>
+      <path d="M0 19 C10 21 20 25 27 30"/>
+    </g>
+  </g>
+
+  <!-- 4. BOTTOM-RIGHT: BIRD FOOT / CLAW (雀仔爪 — filled vector silhouette so every renderer shows all toes!) -->
+  <g transform="translate(334,334)">
+    <!-- Solid ankle/tarsus + knuckle -->
+    <path d="M-5 -44 L5 -44 L6 -12 L-6 -12 Z" fill="#fff8e8"/>
+    <circle cx="0" cy="-10" r="8" fill="#fff8e8"/>
+    <!-- Rear toe (hallux) pointing back/slightly up-left -->
+    <path d="M-6 -12 L-22 -2 L-28 0 L-22 6 L-17 4 L-4 -5 Z" fill="#fff8e8"/>
+    <!-- Left front toe + claw -->
+    <path d="M-5 -8 L-34 22 L-41 34 L-27 28 L1 -4 Z" fill="#f0c97e"/>
+    <path d="M-34 22 L-42 35 L-29 29 Z" fill="#fff8e8"/>
+    <!-- Center front toe + claw (longest, filled polygon!) -->
+    <path d="M-5 -6 L5 -6 L4 34 L0 46 L-4 34 Z" fill="#f0c97e"/>
+    <path d="M-4 33 L4 33 L0 48 Z" fill="#fff8e8"/>
+    <!-- Right front toe + claw -->
+    <path d="M5 -8 L34 22 L41 34 L27 28 L-1 -4 Z" fill="#f0c97e"/>
+    <path d="M34 22 L42 35 L29 29 Z" fill="#fff8e8"/>
+  </g>
+</svg>
