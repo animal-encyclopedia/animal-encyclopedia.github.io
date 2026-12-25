@@ -1,0 +1,399 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" width="720" height="960" role="img" aria-label="Original Dreamy Twilight Kitten Illustration">
+  <defs>
+    <!-- Sky & Horizon Gradients -->
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b1836"/>
+      <stop offset="22%" stop-color="#18345e"/>
+      <stop offset="46%" stop-color="#3c5e8c"/>
+      <stop offset="66%" stop-color="#b9868c"/>
+      <stop offset="79%" stop-color="#efc198"/>
+      <stop offset="87%" stop-color="#f9dfae"/>
+      <stop offset="100%" stop-color="#22324d"/>
+    </linearGradient>
+
+    <radialGradient id="sunsetSun" cx="68%" cy="76%" r="48%">
+      <stop offset="0%" stop-color="#fff8de" stop-opacity="0.96"/>
+      <stop offset="24%" stop-color="#ffe0a6" stop-opacity="0.72"/>
+      <stop offset="56%" stop-color="#f0a890" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#f0a890" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="waterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f6cfa0" stop-opacity="0.7"/>
+      <stop offset="30%" stop-color="#6b7a99" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#14233d"/>
+    </linearGradient>
+
+    <linearGradient id="cloudPeach" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffe9c8" stop-opacity="0.8"/>
+      <stop offset="60%" stop-color="#df9fa0" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#5d6f94" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <!-- Original Kitten Fur (Snowy Cream + Honey Peach + Soft Lavender-Grey Patches) -->
+    <linearGradient id="kitCream" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#fffaf0"/>
+      <stop offset="48%" stop-color="#f7ebda"/>
+      <stop offset="84%" stop-color="#dec7b6"/>
+      <stop offset="100%" stop-color="#bfa49a"/>
+    </linearGradient>
+
+    <linearGradient id="kitHoney" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7b980"/>
+      <stop offset="55%" stop-color="#df8c5d"/>
+      <stop offset="100%" stop-color="#ab6146"/>
+    </linearGradient>
+
+    <linearGradient id="kitSlate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a2aec2"/>
+      <stop offset="60%" stop-color="#76849c"/>
+      <stop offset="100%" stop-color="#525e78"/>
+    </linearGradient>
+
+    <linearGradient id="earPink" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffd5cc"/>
+      <stop offset="55%" stop-color="#eba8a3"/>
+      <stop offset="100%" stop-color="#bd7d82"/>
+    </linearGradient>
+
+    <!-- Luminous Emerald-Jade Anime Eyes -->
+    <linearGradient id="irisGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10313d"/>
+      <stop offset="32%" stop-color="#1d6a75"/>
+      <stop offset="66%" stop-color="#50b4a8"/>
+      <stop offset="100%" stop-color="#cbf7da"/>
+    </linearGradient>
+
+    <linearGradient id="scarfGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a7c8f2"/>
+      <stop offset="50%" stop-color="#719ad1"/>
+      <stop offset="100%" stop-color="#4868a6"/>
+    </linearGradient>
+
+    <linearGradient id="ledgeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e3bfa1"/>
+      <stop offset="14%" stop-color="#8c6966"/>
+      <stop offset="55%" stop-color="#403747"/>
+      <stop offset="100%" stop-color="#1d1b2b"/>
+    </linearGradient>
+
+    <!-- Rim Light & Glow Filters -->
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="bigHalo" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="rimBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+
+    <filter id="bokehBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5"/>
+    </filter>
+
+    <radialGradient id="bfGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffef2"/>
+      <stop offset="45%" stop-color="#ffe7a6" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ffd082" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 1. DREAMY TWILIGHT SKY -->
+  <rect width="720" height="960" fill="url(#skyGrad)"/>
+  <rect width="720" height="960" fill="url(#sunsetSun)"/>
+
+  <!-- Delicate Twinkling Stars -->
+  <g fill="#fff8e3">
+    <circle cx="96" cy="92" r="2.2" opacity="0.85"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="182" cy="66" r="1.4" opacity="0.7"/>
+    <circle cx="290" cy="118" r="2" opacity="0.9"><animate attributeName="opacity" values="0.9;0.25;0.9" dur="4.2s" repeatCount="indefinite"/></circle>
+    <circle cx="412" cy="54" r="1.8" opacity="0.75"/>
+    <circle cx="526" cy="96" r="2.4" opacity="0.88"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="628" cy="148" r="1.7" opacity="0.8"/>
+    <circle cx="64" cy="212" r="1.5" opacity="0.65"/>
+    <circle cx="644" cy="260" r="2.1" opacity="0.85"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="5s" repeatCount="indefinite"/></circle>
+    <!-- Delicate 4-point star -->
+    <path d="M582 72 L585 82 L595 85 L585 88 L582 98 L579 88 L569 85 L579 82 Z" opacity="0.9">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="3.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M142 152 L144 159 L151 161 L144 163 L142 170 L140 163 L133 161 L140 159 Z" opacity="0.75">
+      <animate attributeName="opacity" values="0.9;0.3;0.9" dur="4.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Soft Crescent Moon -->
+  <g transform="translate(152, 118)" filter="url(#softGlow)">
+    <path d="M18 -30 A34 34 0 1 0 38 22 A28 28 0 1 1 18 -30 Z" fill="#fff2cc"/>
+  </g>
+
+  <!-- Painted Watercolor Sunset Clouds -->
+  <g opacity="0.86">
+    <path d="M-20 430 Q60 360 175 390 Q260 340 360 386 Q450 355 540 400 Q650 370 760 420 L760 560 L-20 560 Z" fill="#5e688f" opacity="0.34"/>
+    <path d="M-20 530 Q90 462 210 500 Q330 448 450 492 Q565 450 660 498 Q710 480 750 510 L750 675 L-20 675 Z" fill="url(#cloudPeach)"/>
+    <path d="M220 595 Q340 535 470 572 Q585 520 740 568 L740 695 L220 695 Z" fill="#ffe2b8" opacity="0.52"/>
+  </g>
+
+  <!-- Distant Soft Harbor Skyline Silhouette -->
+  <g fill="#424a6e" opacity="0.38">
+    <rect x="30" y="618" width="28" height="72"/>
+    <rect x="66" y="592" width="22" height="98"/>
+    <rect x="96" y="628" width="38" height="62"/>
+    <rect x="462" y="608" width="26" height="82"/>
+    <rect x="496" y="576" width="30" height="114"/>
+    <rect x="534" y="614" width="44" height="76"/>
+    <rect x="586" y="596" width="24" height="94"/>
+    <rect x="618" y="624" width="48" height="66"/>
+  </g>
+  <!-- Warm city window sparkles -->
+  <g fill="#ffe8b0" opacity="0.65">
+    <rect x="506" y="590" width="3" height="3"/><rect x="514" y="602" width="3" height="3"/>
+    <rect x="546" y="628" width="4" height="3"/><rect x="594" y="610" width="3" height="3"/>
+    <rect x="74" y="606" width="3" height="3"/><rect x="108" y="642" width="4" height="3"/>
+  </g>
+
+  <!-- Shimmering Harbor Water -->
+  <rect x="0" y="688" width="720" height="145" fill="url(#waterGrad)"/>
+  <g fill="#fff1c4" opacity="0.68">
+    <ellipse cx="510" cy="704" rx="88" ry="4"/>
+    <ellipse cx="496" cy="720" rx="64" ry="3.5" opacity="0.72"/>
+    <ellipse cx="534" cy="738" rx="94" ry="3.2" opacity="0.55"/>
+    <ellipse cx="478" cy="760" rx="52" ry="2.8" opacity="0.45"/>
+    <ellipse cx="140" cy="716" rx="46" ry="2.5" opacity="0.4"/>
+    <ellipse cx="628" cy="730" rx="34" ry="2.2" opacity="0.5"/>
+  </g>
+
+  <!-- Soft Background Bokeh Orbs -->
+  <g filter="url(#bokehBlur)">
+    <circle cx="118" cy="286" r="14" fill="#fff0c8" opacity="0.34"/>
+    <circle cx="604" cy="220" r="18" fill="#ffe4ad" opacity="0.32"/>
+    <circle cx="520" cy="366" r="24" fill="#fff4d6" opacity="0.28"/>
+    <circle cx="240" cy="400" r="11" fill="#bde0fa" opacity="0.3"/>
+    <circle cx="640" cy="466" r="15" fill="#ffd9b3" opacity="0.38"/>
+    <circle cx="88" cy="520" r="16" fill="#fff3cc" opacity="0.28"/>
+  </g>
+
+  <!-- 2. FOREGROUND SUNLIT STONE WINDOW LEDGE -->
+  <path d="M-20 806 Q360 778 740 804 L740 970 L-20 970 Z" fill="url(#ledgeGrad)"/>
+  <path d="M-20 808 Q360 780 740 806" fill="none" stroke="#ffebbf" stroke-width="4.5" opacity="0.78"/>
+  <!-- Soft contact shadow under kitten -->
+  <ellipse cx="330" cy="836" rx="158" ry="22" fill="#171422" opacity="0.46"/>
+
+  <!-- 3. ORIGINAL ANIMATED DREAMY KITTEN -->
+  <!-- Warm Golden Sunset Rim Halo behind Kitten -->
+  <g filter="url(#rimBlur)" opacity="0.75">
+    <path d="M168 656 C100 660, 74 560, 128 492 C142 474, 160 492, 152 522 C146 544, 148 594, 178 608 Z" fill="#ffe6a8"/>
+    <path d="M226 420 L196 286 L296 364 Z" fill="#ffedc0"/>
+    <path d="M402 414 L466 286 L360 364 Z" fill="#ffedc0"/>
+    <ellipse cx="326" cy="442" rx="126" ry="110" fill="#ffe3a8"/>
+    <path d="M210 780 C196 630, 240 520, 326 520 C414 520, 460 630, 450 780 Z" fill="#ffdda0"/>
+  </g>
+
+  <!-- Gently Breathing Kitten Group -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="3.6s" repeatCount="indefinite"/>
+
+    <!-- Plush Curled Tail (Soft Slate & Cream Tip) -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-4 198 730; 6 198 730; -4 198 730" dur="3.2s" repeatCount="indefinite"/>
+      <path d="M210 752 C112 758, 72 646, 118 552 C136 516, 166 534, 158 576 C150 618, 166 672, 224 680 Z" fill="url(#kitCream)" stroke="#5b4642" stroke-width="2.6" stroke-linejoin="round"/>
+      <!-- Honey & slate calico tail bands -->
+      <path d="M98 632 C122 618, 148 626, 158 638" fill="none" stroke="url(#kitHoney)" stroke-width="24" stroke-linecap="round" opacity="0.82"/>
+      <path d="M112 574 C132 562, 150 568, 158 578" fill="none" stroke="url(#kitSlate)" stroke-width="20" stroke-linecap="round" opacity="0.82"/>
+      <path d="M126 534 C142 528, 154 536, 158 548" fill="none" stroke="#fff9ef" stroke-width="14" stroke-linecap="round"/>
+      <!-- Glowing golden tail rim -->
+      <path d="M116 554 C76 644, 108 748, 200 754" fill="none" stroke="#ffe9b3" stroke-width="4" stroke-linecap="round" opacity="0.72"/>
+    </g>
+
+    <!-- Main Fluffy Seated Body -->
+    <path d="M206 792 C192 664, 222 536, 326 530 C428 524, 466 654, 452 792 C446 826, 214 826, 206 792 Z" fill="url(#kitCream)" stroke="#5b4642" stroke-width="2.8"/>
+
+    <!-- Calico Back & Shoulder Patches (Honey Peach & Soft Slate) -->
+    <path d="M210 662 C226 600, 266 566, 292 590 C298 628, 266 686, 212 710 Z" fill="url(#kitHoney)" opacity="0.88"/>
+    <path d="M208 722 C238 708, 264 734, 254 776 L210 784 Z" fill="url(#kitSlate)" opacity="0.78"/>
+    <path d="M398 602 C432 618, 448 666, 444 712 C416 704, 392 666, 398 602 Z" fill="url(#kitHoney)" opacity="0.75"/>
+
+    <!-- Soft Fluffy Cream Chest Bib -->
+    <path d="M276 544 C308 534, 354 534, 386 552 C406 618, 394 720, 336 742 C276 720, 258 618, 276 544 Z" fill="#fffaf2"/>
+    <!-- Delicate chest fluff strokes -->
+    <path d="M294 612 Q310 628 324 612 Q338 630 356 612 Q370 624 380 610" fill="none" stroke="#e4d0c0" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Cute Seated Front Legs & White Paws -->
+    <path d="M266 664 C262 722, 262 786, 276 808 C294 824, 332 824, 336 802 C338 776, 334 716, 326 664 Z" fill="url(#kitCream)" stroke="#5b4642" stroke-width="2.4"/>
+    <path d="M342 666 C340 718, 340 778, 352 802 C368 824, 412 822, 418 796 C424 762, 416 706, 404 664 Z" fill="url(#kitCream)" stroke="#5b4642" stroke-width="2.4"/>
+    <!-- Soft paw pads lines -->
+    <path d="M286 806 L286 816 M302 808 L302 818 M316 806 L316 816" stroke="#85655e" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M366 806 L366 816 M382 808 L382 818 M398 804 L398 814" stroke="#85655e" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Back tucked paw -->
+    <ellipse cx="232" cy="804" rx="34" ry="20" fill="url(#kitCream)" stroke="#5b4642" stroke-width="2.4"/>
+    <path d="M216 808 L216 816 M232 810 L232 818" stroke="#85655e" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Trailing Silk Twilight-Blue Ribbon Scarf & Camellia Charm -->
+    <g>
+      <path d="M250 538 Q330 572 414 540" fill="none" stroke="url(#scarfGrad)" stroke-width="18" stroke-linecap="round"/>
+      <path d="M250 538 Q330 572 414 540" fill="none" stroke="#dcecff" stroke-width="3.5" stroke-linecap="round" opacity="0.65"/>
+      <!-- Fluttering ribbon tails -->
+      <path d="M376 552 C412 582, 448 614, 434 654 C412 632, 392 602, 368 564 Z" fill="url(#scarfGrad)" stroke="#395285" stroke-width="1.8">
+        <animate attributeName="d" values="M376 552 C412 582, 448 614, 434 654 C412 632, 392 602, 368 564 Z; M376 552 C424 576, 466 600, 456 640 C428 624, 398 596, 368 564 Z; M376 552 C412 582, 448 614, 434 654 C412 632, 392 602, 368 564 Z" dur="3.8s" repeatCount="indefinite"/>
+      </path>
+      <!-- Tiny Cream-Gold Flower Bow -->
+      <g transform="translate(362, 558)">
+        <circle cx="-11" cy="2" r="10" fill="#fff7e6" stroke="#c9a890" stroke-width="1.4"/>
+        <circle cx="11" cy="2" r="10" fill="#ffd9cc" stroke="#c99588" stroke-width="1.4"/>
+        <circle cx="0" cy="-9" r="9.5" fill="#fffbf2" stroke="#c9a890" stroke-width="1.4"/>
+        <circle cx="0" cy="11" r="9" fill="#ffe7de" stroke="#c99588" stroke-width="1.4"/>
+        <circle cx="0" cy="1" r="6" fill="#f5cc74" stroke="#b07c33" stroke-width="1.4"/>
+      </g>
+    </g>
+
+    <!-- 4. HEAD (Looking Gently Upward Toward The Glowing Butterfly!) -->
+    <g transform="rotate(-5 330 460)">
+      <!-- Fluffy Left Ear (Slate Patch) -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0 250 380; -5 250 380; 0 250 380; 0 250 380" dur="5.2s" repeatCount="indefinite"/>
+        <path d="M222 414 L182 268 L302 356 Z" fill="url(#kitCream)" stroke="#5b4642" stroke-width="2.8" stroke-linejoin="round"/>
+        <path d="M222 414 L182 268 L266 340 Z" fill="url(#kitSlate)" opacity="0.72"/>
+        <path d="M228 394 L204 298 L286 360 Z" fill="url(#earPink)"/>
+        <path d="M228 378 Q242 362 248 386 M246 376 Q256 360 264 382" fill="none" stroke="#fff8ee" stroke-width="3.6" stroke-linecap="round"/>
+        <!-- Rim light on ear edge -->
+        <path d="M185 274 L220 400" fill="none" stroke="#ffefc4" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+      </g>
+
+      <!-- Fluffy Right Ear (Honey Patch) -->
+      <path d="M412 406 L468 268 L350 356 Z" fill="url(#kitCream)" stroke="#5b4642" stroke-width="2.8" stroke-linejoin="round"/>
+      <path d="M412 406 L468 268 L392 332 Z" fill="url(#kitHoney)" opacity="0.82"/>
+      <path d="M402 388 L442 298 L366 360 Z" fill="url(#earPink)"/>
+      <path d="M400 376 Q388 360 382 382" fill="none" stroke="#fff8ee" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M466 272 L416 394" fill="none" stroke="#ffefc4" stroke-width="4.5" stroke-linecap="round" opacity="0.88"/>
+
+      <!-- Main Fluffy Round Head with Cheek Ruffs -->
+      <path d="M204 452 C196 376, 250 330, 330 330 C410 330, 464 378, 456 452 C466 472, 462 496, 444 504 C432 544, 386 566, 330 566 C274 566, 226 544, 216 504 C196 496, 192 472, 204 452 Z" fill="url(#kitCream)" stroke="#5b4642" stroke-width="2.8" stroke-linejoin="round"/>
+
+      <!-- Top Forehead Fur Tuft -->
+      <path d="M300 334 Q314 300 332 326 Q348 302 362 334" fill="#fffaf2" stroke="#5b4642" stroke-width="2.4" stroke-linejoin="round"/>
+
+      <!-- Cute Calico Forehead Patches -->
+      <path d="M222 388 C240 348, 286 334, 308 352 C292 384, 256 408, 222 414 Z" fill="url(#kitSlate)" opacity="0.72"/>
+      <path d="M362 340 C406 348, 440 378, 448 416 C416 404, 386 384, 362 340 Z" fill="url(#kitHoney)" opacity="0.8"/>
+
+      <!-- Golden rim highlight hugging crown & right cheek -->
+      <path d="M332 330 C404 330, 456 374, 456 446" fill="none" stroke="#fff2c8" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+
+      <!-- Rosy Anime Blush -->
+      <ellipse cx="256" cy="494" rx="28" ry="13" fill="#f7a49c" opacity="0.46"/>
+      <ellipse cx="412" cy="488" rx="24" ry="12" fill="#f7a49c" opacity="0.46"/>
+
+      <!-- Big Luminous Emerald-Jade Anime Eyes (Blinking gently around eye center!) -->
+      <g transform="translate(336, 446)">
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1 1; 1 1; 1 0.08; 1 1; 1 1" keyTimes="0; 0.90; 0.93; 0.96; 1" dur="4.6s" repeatCount="indefinite"/>
+          <g transform="translate(-336, -446)">
+            <!-- Left Eye -->
+            <ellipse cx="286" cy="448" rx="34" ry="38" fill="url(#irisGrad)" stroke="#1b2a30" stroke-width="3.2"/>
+            <ellipse cx="286" cy="445" rx="18" ry="23" fill="#0e2229"/>
+            <ellipse cx="286" cy="468" rx="19" ry="10" fill="#a8ffe2" opacity="0.58"/>
+            <circle cx="272" cy="428" r="10.5" fill="#ffffff"/>
+            <circle cx="301" cy="456" r="5" fill="#fff7db"/>
+            <circle cx="268" cy="454" r="3" fill="#d9fffa"/>
+            <!-- Eyelash curve -->
+            <path d="M250 434 Q286 402 320 432" fill="none" stroke="#2a2224" stroke-width="5.2" stroke-linecap="round"/>
+
+            <!-- Right Eye -->
+            <ellipse cx="386" cy="444" rx="30" ry="36" fill="url(#irisGrad)" stroke="#1b2a30" stroke-width="3.2"/>
+            <ellipse cx="386" cy="441" rx="16" ry="22" fill="#0e2229"/>
+            <ellipse cx="386" cy="464" rx="17" ry="9" fill="#a8ffe2" opacity="0.58"/>
+            <circle cx="374" cy="425" r="9.5" fill="#ffffff"/>
+            <circle cx="399" cy="452" r="4.5" fill="#fff7db"/>
+            <circle cx="372" cy="451" r="2.8" fill="#d9fffa"/>
+            <path d="M356 430 Q386 400 416 428" fill="none" stroke="#2a2224" stroke-width="5" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+
+      <!-- Tiny Pink Nose & Gentle Smile -->
+      <path d="M332 480 L348 480 L340 490 Z" fill="#ec8d8e"/>
+      <path d="M340 490 C338 504, 322 508, 316 498 M340 490 C342 504, 358 508, 364 498" fill="none" stroke="#634540" stroke-width="3" stroke-linecap="round"/>
+      <ellipse cx="340" cy="501" rx="4.5" ry="4" fill="#ea888a" opacity="0.45"/>
+
+      <!-- Delicate Luminous Whiskers -->
+      <g stroke="#fff8eb" stroke-width="2" stroke-linecap="round" opacity="0.92">
+        <path d="M254 484 L178 468"/>
+        <path d="M250 496 L172 498"/>
+        <path d="M258 508 L190 526"/>
+        <path d="M416 478 L488 462"/>
+        <path d="M418 490 L494 492"/>
+        <path d="M412 502 L478 518"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 5. MAGICAL GLOWING BUTTERFLIES (Flapping & Floating!) -->
+  <!-- Hero Butterfly right where the kitten is gazing! -->
+  <g transform="translate(494, 304)">
+    <animateTransform attributeName="transform" type="translate" values="494,304; 484,282; 504,294; 494,304" dur="5.6s" repeatCount="indefinite"/>
+    <circle r="44" fill="url(#bfGlow)" opacity="0.8"/>
+    <g filter="url(#softGlow)" fill="#fff8d6">
+      <path d="M0 4 C-14 -18, -42 -26, -38 -2 C-34 14, -12 16, -2 8 C-18 22, -26 36, -12 38 C-4 38, 0 22, 0 12 C0 22, 4 38, 12 38 C26 36, 18 22, 2 8 C12 16, 34 14, 38 -2 C42 -26, 14 -18, 0 4 Z">
+        <animateTransform attributeName="transform" type="scale" values="1 1; 0.36 1.05; 1 1" dur="0.52s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+
+  <!-- Upper Left Butterfly -->
+  <g transform="translate(116, 290) scale(0.56) rotate(-18)">
+    <circle r="38" fill="url(#bfGlow)" opacity="0.65"/>
+    <g filter="url(#softGlow)" fill="#fff5cc">
+      <path d="M0 4 C-14 -18, -42 -26, -38 -2 C-34 14, -12 16, -2 8 C-18 22, -26 36, -12 38 C-4 38, 0 22, 0 12 C0 22, 4 38, 12 38 C26 36, 18 22, 2 8 C12 16, 34 14, 38 -2 C42 -26, 14 -18, 0 4 Z">
+        <animateTransform attributeName="transform" type="scale" values="1 1; 0.4 1.05; 1 1" dur="0.46s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+
+  <!-- Upper Center Butterfly -->
+  <g transform="translate(362, 166) scale(0.68) rotate(12)">
+    <circle r="40" fill="url(#bfGlow)" opacity="0.72"/>
+    <g filter="url(#bigHalo)" fill="#fff7d4">
+      <path d="M0 4 C-14 -18, -42 -26, -38 -2 C-34 14, -12 16, -2 8 C-18 22, -26 36, -12 38 C-4 38, 0 22, 0 12 C0 22, 4 38, 12 38 C26 36, 18 22, 2 8 C12 16, 34 14, 38 -2 C42 -26, 14 -18, 0 4 Z">
+        <animateTransform attributeName="transform" type="scale" values="1 1; 0.38 1.04; 1 1" dur="0.58s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+
+  <!-- Lower Right Butterfly -->
+  <g transform="translate(612, 622) scale(0.52) rotate(-14)">
+    <circle r="34" fill="url(#bfGlow)" opacity="0.65"/>
+    <g filter="url(#softGlow)" fill="#ffeeb8">
+      <path d="M0 4 C-14 -18, -42 -26, -38 -2 C-34 14, -12 16, -2 8 C-18 22, -26 36, -12 38 C-4 38, 0 22, 0 12 C0 22, 4 38, 12 38 C26 36, 18 22, 2 8 C12 16, 34 14, 38 -2 C42 -26, 14 -18, 0 4 Z">
+        <animateTransform attributeName="transform" type="scale" values="1 1; 0.42 1.05; 1 1" dur="0.49s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+
+  <!-- Tiny Drifting Firefly Sparks -->
+  <g fill="#fff8d6" filter="url(#softGlow)">
+    <circle cx="430" cy="240" r="3.5"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="556" cy="408" r="4"><animate attributeName="opacity" values="1;0.2;1" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="264" cy="236" r="3"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="586" cy="522" r="3.2"><animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="152" cy="610" r="3.8"><animate attributeName="opacity" values="0.9;0.3;0.9" dur="2.9s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- Soft Foreground Grass Blades Framing Bottom Corners -->
+  <g fill="#1c1c2e" opacity="0.72">
+    <path d="M-10 960 Q28 848 64 872 Q36 908 42 960 Z"/>
+    <path d="M36 960 Q68 874 104 900 Q76 924 72 960 Z"/>
+    <path d="M624 960 Q658 840 704 868 Q674 912 678 960 Z"/>
+    <path d="M674 960 Q704 862 738 890 L738 960 Z"/>
+  </g>
+</svg>
